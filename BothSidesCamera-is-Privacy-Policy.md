@@ -7,3 +7,6 @@ Information for collecting apps using AVCaptureMultiCamSessionAPI is for the pur
 This policy, BothSidesCamera, does not collect or process your personal information.
 
 Please contact us at any time for any other questions regarding bothSidesCamera's privacy protection.
+
+
+access　is dbank0208@gmail.com
